@@ -27,7 +27,7 @@
     "database": "*",
     "dotenv-cli": "^7.2.1",
     "env": "*",
-    "eslint": "^8.36.0",
+    "eslint": "^9.39.2",
     "eslint-config-next": "^13.2.4",
     "next": "^13.2.4",
     "next-auth": "^4.20.1",
